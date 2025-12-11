@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "802562897868",
+    "project_id": "clone-9012a",
+    "storage_bucket": "clone-9012a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802562897868:android:4bf6559882482706768f69",
+        "android_client_info": {
+          "package_name": "com.example.youtube"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "802562897868-b36e0la7t2f1eh7m2seggt59blgf8f5a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.youtube",
+            "certificate_hash": "c910fb6d4926fa993534f63958be1e8ce3a230f9"
+          }
+        },
+        {
+          "client_id": "802562897868-isci5bbccqu2umiosv0j23dbqgagjjo7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYbxLONA4csePwzKivOkjDTiB_RZVFIWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "802562897868-isci5bbccqu2umiosv0j23dbqgagjjo7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
